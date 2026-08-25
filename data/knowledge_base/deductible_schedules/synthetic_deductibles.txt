@@ -1,0 +1,21 @@
+SYNTHETIC MOTOR INSURANCE DEDUCTIBLE REFERENCE
+FOR DEVELOPMENT AND TESTING ONLY
+
+IMPORTANT:
+These values are for software development testing only.
+Production systems must retrieve the current applicable
+policy/excess schedule.
+
+PRIVATE CAR:
+
+Engine capacity up to 1500cc:
+Compulsory deductible: INR 1000
+
+Engine capacity above 1500cc:
+Compulsory deductible: INR 2000
+
+Voluntary deductible:
+Apply only when explicitly present in the policy data.
+
+SOURCE:
+Synthetic Development Deductible Schedule

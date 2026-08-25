@@ -1,0 +1,38 @@
+# Core
+python-dotenv
+pydantic
+pydantic-settings
+
+# Document Processing
+pypdf
+pdfplumber
+
+# PII Detection & Anonymization
+presidio-analyzer
+presidio-anonymizer
+
+# RAG
+langchain
+langchain-community
+langchain-text-splitters
+faiss-cpu
+
+# Memory
+mem0ai
+
+# LLM
+groq
+
+# Guardrails
+guardrails-ai
+
+# Observability
+langsmith
+
+# UI
+streamlit
+
+# Utilities
+requests
+numpy
+pandas

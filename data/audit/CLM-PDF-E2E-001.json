@@ -1,0 +1,219 @@
+{
+  "claim_id": "CLM-PDF-E2E-001",
+  "timestamp": "2026-08-23T18:23:52.409535+00:00",
+  "source_document": "sample_garage_estimate.pdf",
+  "extracted_claim": {
+    "claim_id": "CLM-PDF-E2E-001",
+    "vehicle": {
+      "age_years": 3.3333333333333335,
+      "engine_cc": 1197,
+      "vehicle_type": "private car"
+    },
+    "policy": {
+      "policy_type": "Comprehensive Private Car Package Policy",
+      "ncb_percentage": 35,
+      "zero_depreciation_active": false,
+      "compulsory_excess": 1000.0
+    },
+    "line_items": [
+      {
+        "part_name": "Front Bumper",
+        "category": "plastic",
+        "claimed_amount": 4500.0
+      },
+      {
+        "part_name": "Left Headlamp Assembly",
+        "category": "glass",
+        "claimed_amount": 6000.0
+      },
+      {
+        "part_name": "Front Left Fender",
+        "category": "metal",
+        "claimed_amount": 8000.0
+      },
+      {
+        "part_name": "Engine Sump Replacement",
+        "category": "metal",
+        "claimed_amount": 12000.0
+      },
+      {
+        "part_name": "Bumper & Fender Painting Labour",
+        "category": "labour",
+        "claimed_amount": 4000.0
+      }
+    ],
+    "accident_description": "Vehicle hit a road divider on the front left corner during night driving.",
+    "raw_text": "--- Page 1 ---\nSAMPLE MOTOR OD GARAGE ESTIMATE\nVehicle Age: 3 Years 4 Months\nEngine Capacity: 1197cc\nPolicy Type: Comprehensive Private Car Package Policy\nZero Depreciation: No\nCompulsory Excess: Rs. 1,000\nNCB: 35%\nAccident Description:\nVehicle hit a road divider on the front left corner during night driving.\nGarage Estimate Items:\n1. Front Bumper (Plastic): Rs. 4,500\n2. Left Headlamp Assembly (Glass): Rs. 6,000\n3. Front Left Fender (Metal): Rs. 8,000\n4. Engine Sump Replacement (Mechanical): Rs. 12,000\n5. Bumper & Fender Painting Labour: Rs. 4,000"
+  },
+  "pii_detection_count": 0,
+  "calculation": {
+    "total_claimed": 34500.0,
+    "total_depreciation": 7250.0,
+    "total_after_depreciation": 27250.0,
+    "deductible": 1000.0,
+    "final_payable": 26250.0,
+    "deductible_evidence": [
+      {
+        "source": "synthetic_deductibles.txt",
+        "document_type": "deductible",
+        "text": "SYNTHETIC MOTOR INSURANCE DEDUCTIBLE REFERENCE\nFOR DEVELOPMENT AND TESTING ONLY\n\nIMPORTANT:\nThese values are for software development testing only.\nProduction systems must retrieve the current applicable\npolicy/excess schedule.\n\nPRIVATE CAR:\n\nEngine capacity up to 1500cc:\nCompulsory deductible: INR 1000\n\nEngine capacity above 1500cc:\nCompulsory deductible: INR 2000\n\nVoluntary deductible:\nApply only when explicitly present in the policy data.\n\nSOURCE:\nSynthetic Development Deductible Schedule",
+        "score": 0.7582005858421326
+      }
+    ],
+    "line_items": [
+      {
+        "part_name": "Front Bumper",
+        "category": "plastic",
+        "claimed_amount": 4500.0,
+        "depreciation_rate": 0.5,
+        "depreciation_amount": 2250.0,
+        "amount_after_depreciation": 2250.0,
+        "add_on_applied": false,
+        "payable_before_deductible": 2250.0,
+        "evidence": [
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "Vehicle age above 1 year and up to 2 years:\n15% depreciation\n\nVehicle age above 2 years and up to 3 years:\n25% depreciation\n\nVehicle age above 3 years and up to 4 years:\n25% depreciation\n\nVehicle age above 4 years and up to 5 years:\n35% depreciation\n\nVehicle age above 5 years and up to 10 years:\n40% depreciation\n\nVehicle age above 10 years:\n50% depreciation\n\nPlastic / Nylon / Rubber Parts:\n50% depreciation for development testing.\n\nGlass Parts:\n0% depreciation for development testing.",
+            "score": 0.6825203895568848
+          },
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "SYNTHETIC MOTOR OD TARIFF REFERENCE\nFOR DEVELOPMENT AND TESTING ONLY\n\nIMPORTANT:\nThis is a synthetic development document and is not an official\nIndian Motor Tariff document. Production decisions must use\nauthorized and current policy/tariff sources.\n\nSECTION: DEPRECIATION\n\nMetal Parts:\nFor development testing, the following age-based depreciation\nschedule is used:\n\nVehicle age up to 6 months:\n0% depreciation\n\nVehicle age above 6 months and up to 1 year:\n5% depreciation",
+            "score": 0.9593384265899658
+          },
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "LABOUR:\nLabour charges do not receive material depreciation.\nApplicable garage labour/rate schedules must be retrieved\nfrom the relevant authorized source.\n\nSOURCE:\nSynthetic Development IMT Reference - Section: Depreciation",
+            "score": 1.2843377590179443
+          }
+        ]
+      },
+      {
+        "part_name": "Left Headlamp Assembly",
+        "category": "glass",
+        "claimed_amount": 6000.0,
+        "depreciation_rate": 0.0,
+        "depreciation_amount": 0.0,
+        "amount_after_depreciation": 6000.0,
+        "add_on_applied": false,
+        "payable_before_deductible": 6000.0,
+        "evidence": [
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "Vehicle age above 1 year and up to 2 years:\n15% depreciation\n\nVehicle age above 2 years and up to 3 years:\n25% depreciation\n\nVehicle age above 3 years and up to 4 years:\n25% depreciation\n\nVehicle age above 4 years and up to 5 years:\n35% depreciation\n\nVehicle age above 5 years and up to 10 years:\n40% depreciation\n\nVehicle age above 10 years:\n50% depreciation\n\nPlastic / Nylon / Rubber Parts:\n50% depreciation for development testing.\n\nGlass Parts:\n0% depreciation for development testing.",
+            "score": 0.6810651421546936
+          },
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "SYNTHETIC MOTOR OD TARIFF REFERENCE\nFOR DEVELOPMENT AND TESTING ONLY\n\nIMPORTANT:\nThis is a synthetic development document and is not an official\nIndian Motor Tariff document. Production decisions must use\nauthorized and current policy/tariff sources.\n\nSECTION: DEPRECIATION\n\nMetal Parts:\nFor development testing, the following age-based depreciation\nschedule is used:\n\nVehicle age up to 6 months:\n0% depreciation\n\nVehicle age above 6 months and up to 1 year:\n5% depreciation",
+            "score": 1.096352219581604
+          },
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "LABOUR:\nLabour charges do not receive material depreciation.\nApplicable garage labour/rate schedules must be retrieved\nfrom the relevant authorized source.\n\nSOURCE:\nSynthetic Development IMT Reference - Section: Depreciation",
+            "score": 1.4883172512054443
+          }
+        ]
+      },
+      {
+        "part_name": "Front Left Fender",
+        "category": "metal",
+        "claimed_amount": 8000.0,
+        "depreciation_rate": 0.25,
+        "depreciation_amount": 2000.0,
+        "amount_after_depreciation": 6000.0,
+        "add_on_applied": false,
+        "payable_before_deductible": 6000.0,
+        "evidence": [
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "Vehicle age above 1 year and up to 2 years:\n15% depreciation\n\nVehicle age above 2 years and up to 3 years:\n25% depreciation\n\nVehicle age above 3 years and up to 4 years:\n25% depreciation\n\nVehicle age above 4 years and up to 5 years:\n35% depreciation\n\nVehicle age above 5 years and up to 10 years:\n40% depreciation\n\nVehicle age above 10 years:\n50% depreciation\n\nPlastic / Nylon / Rubber Parts:\n50% depreciation for development testing.\n\nGlass Parts:\n0% depreciation for development testing.",
+            "score": 0.6783672571182251
+          },
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "SYNTHETIC MOTOR OD TARIFF REFERENCE\nFOR DEVELOPMENT AND TESTING ONLY\n\nIMPORTANT:\nThis is a synthetic development document and is not an official\nIndian Motor Tariff document. Production decisions must use\nauthorized and current policy/tariff sources.\n\nSECTION: DEPRECIATION\n\nMetal Parts:\nFor development testing, the following age-based depreciation\nschedule is used:\n\nVehicle age up to 6 months:\n0% depreciation\n\nVehicle age above 6 months and up to 1 year:\n5% depreciation",
+            "score": 0.8763939738273621
+          },
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "LABOUR:\nLabour charges do not receive material depreciation.\nApplicable garage labour/rate schedules must be retrieved\nfrom the relevant authorized source.\n\nSOURCE:\nSynthetic Development IMT Reference - Section: Depreciation",
+            "score": 1.2647820711135864
+          }
+        ]
+      },
+      {
+        "part_name": "Engine Sump Replacement",
+        "category": "metal",
+        "claimed_amount": 12000.0,
+        "depreciation_rate": 0.25,
+        "depreciation_amount": 3000.0,
+        "amount_after_depreciation": 9000.0,
+        "add_on_applied": false,
+        "payable_before_deductible": 9000.0,
+        "evidence": [
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "Vehicle age above 1 year and up to 2 years:\n15% depreciation\n\nVehicle age above 2 years and up to 3 years:\n25% depreciation\n\nVehicle age above 3 years and up to 4 years:\n25% depreciation\n\nVehicle age above 4 years and up to 5 years:\n35% depreciation\n\nVehicle age above 5 years and up to 10 years:\n40% depreciation\n\nVehicle age above 10 years:\n50% depreciation\n\nPlastic / Nylon / Rubber Parts:\n50% depreciation for development testing.\n\nGlass Parts:\n0% depreciation for development testing.",
+            "score": 0.6783672571182251
+          },
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "SYNTHETIC MOTOR OD TARIFF REFERENCE\nFOR DEVELOPMENT AND TESTING ONLY\n\nIMPORTANT:\nThis is a synthetic development document and is not an official\nIndian Motor Tariff document. Production decisions must use\nauthorized and current policy/tariff sources.\n\nSECTION: DEPRECIATION\n\nMetal Parts:\nFor development testing, the following age-based depreciation\nschedule is used:\n\nVehicle age up to 6 months:\n0% depreciation\n\nVehicle age above 6 months and up to 1 year:\n5% depreciation",
+            "score": 0.8763939738273621
+          },
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "LABOUR:\nLabour charges do not receive material depreciation.\nApplicable garage labour/rate schedules must be retrieved\nfrom the relevant authorized source.\n\nSOURCE:\nSynthetic Development IMT Reference - Section: Depreciation",
+            "score": 1.2647820711135864
+          }
+        ]
+      },
+      {
+        "part_name": "Bumper & Fender Painting Labour",
+        "category": "labour",
+        "claimed_amount": 4000.0,
+        "depreciation_rate": 0.0,
+        "depreciation_amount": 0.0,
+        "amount_after_depreciation": 4000.0,
+        "add_on_applied": false,
+        "payable_before_deductible": 4000.0,
+        "evidence": [
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "Vehicle age above 1 year and up to 2 years:\n15% depreciation\n\nVehicle age above 2 years and up to 3 years:\n25% depreciation\n\nVehicle age above 3 years and up to 4 years:\n25% depreciation\n\nVehicle age above 4 years and up to 5 years:\n35% depreciation\n\nVehicle age above 5 years and up to 10 years:\n40% depreciation\n\nVehicle age above 10 years:\n50% depreciation\n\nPlastic / Nylon / Rubber Parts:\n50% depreciation for development testing.\n\nGlass Parts:\n0% depreciation for development testing.",
+            "score": 0.7861210107803345
+          },
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "SYNTHETIC MOTOR OD TARIFF REFERENCE\nFOR DEVELOPMENT AND TESTING ONLY\n\nIMPORTANT:\nThis is a synthetic development document and is not an official\nIndian Motor Tariff document. Production decisions must use\nauthorized and current policy/tariff sources.\n\nSECTION: DEPRECIATION\n\nMetal Parts:\nFor development testing, the following age-based depreciation\nschedule is used:\n\nVehicle age up to 6 months:\n0% depreciation\n\nVehicle age above 6 months and up to 1 year:\n5% depreciation",
+            "score": 0.9370137453079224
+          },
+          {
+            "source": "synthetic_imt_rules.txt",
+            "document_type": "imt",
+            "text": "LABOUR:\nLabour charges do not receive material depreciation.\nApplicable garage labour/rate schedules must be retrieved\nfrom the relevant authorized source.\n\nSOURCE:\nSynthetic Development IMT Reference - Section: Depreciation",
+            "score": 1.0716304779052734
+          }
+        ]
+      }
+    ]
+  },
+  "adjudication": "**Claim Assessment**  \nThe claim concerns a 3.33‑year‑old private car (1197 cc) under a *Comprehensive Private Car Package Policy* with a 35 % NCB and **Zero‑Depreciation not active**. The claimant seeks reimbursement for five line‑items (plastic, glass, metal parts and labour).  \n\n**Supported Facts**  \n\n| Fact | Source |\n|------|--------|\n| Policy type = Comprehensive Private Car Package Policy | Claim memory (id 688f195f‑5d71‑4711‑8540‑aeaf3ba0c748) |\n| NCB = 35 % | Claim memory (id 12aeb3d8‑7714‑4575‑ae56‑b0a06e91a74d) |\n| Zero‑Depreciation coverage = **not** active | Claim memory (id e541d4d1‑28fc‑4051‑835b‑2897046312c8) |\n| Vehicle age = 3.33 years | Claim memory (id f8f2f607‑cbfc‑4b33‑8e7d‑ff69de9dc128) |\n| Engine capacity = 1197 cc (≤ 1500 cc) | Claim memory (id 255a83af‑b590‑4ce7‑b5dc‑a01dd82dad78) |\n| Depreciation rates applied per part (plastic 50 %, glass 0 %, metal 25 %) | Deterministic calculation – line‑item evidence from *synthetic_imt_rules.txt* |\n| Compulsory deductible = INR 1 000 for ≤ 1500 cc | Deductible evidence – *synthetic_deductibles.txt* |\n| Labour does **not** receive material depreciation | Labour evidence – *synthetic_imt_rules.txt* (Labour section) |\n\n**Calculation Summary** *(authoritative – deterministic calculator)*  \n\n| Item | Claimed | Depreciation % | Depreciation Amt | Payable before deductible |\n|------|---------|----------------|------------------|---------------------------|\n| Front Bumper (plastic) | 4 500 | 50 % | 2 250 | 2 250 |\n| Left Headlamp Assembly (glass) | 6 000 | 0 % | 0 | 6 000 |\n| Front Left Fender (metal) | 8 000 | 25 % | 2 000 | 6 000 |\n| Engine Sump Replacement (metal) | 12 000 | 25 % | 3 000 | 9 000 |\n| Bumper & Fender Painting Labour | 4 000 | 0 % | 0 | 4 000 |\n| **Total claimed** | **34 500** | – | **7 250** | **27 250** |\n| Compulsory deductible (engine ≤ 1500 cc) | – | – | – | **1 000** |\n| **Final payable** | – | – | – | **26 250** |\n\n**Decision**  \n**REFER_TO_HUMAN**\n\n**Reasoning**  \n\n1. **Coverage Confirmation Missing** – The only policy‑related evidence provided is the *type* of policy (Comprehensive Private Car Package). No explicit clause or schedule confirming that the policy covers:\n   * Plastic parts (front bumper)  \n   * Glass parts (headlamp assembly)  \n   * Metal body parts (fender, engine sump)  \n   * Labour charges for painting  \n\n   Under the adjudication rules we must not assume that a comprehensive policy automatically covers every component.  \n\n2. **Exclusions / Limits Not Provided** – There is no evidence of:\n   * Any exclusion list (e.g., “engine sump not covered” or “wear‑and‑tear exclusions”).  \n   * Policy sum‑insured or per‑item limits that could cap payable amounts.  \n\n3. **Deductible Applicability** – While the synthetic deductible schedule indicates a compulsory INR 1 000 deductible for vehicles ≤ 1500 cc, we lack a concrete policy excerpt confirming that this deductible is indeed applicable to the current policy (e.g., no voluntary deductible clause, no exemption).  \n\nBecause material coverage conditions cannot be verified, the claim cannot be approved or partially approved on the basis of the available evidence alone. Human underwriting review is required to confirm that the policy terms actually cover each of the claimed items and to check for any applicable exclusions or limits.\n\n**Missing Information**  \n\n| Required Evidence | Why Needed |\n|-------------------|------------|\n| Full policy wording (coverage clauses for plastic, glass, metal parts and labour) | To confirm each line‑item is covered. |\n| Exclusion list for the policy | To ensure none of the claimed parts are excluded (e.g., engine sump). |\n| Policy limits (overall sum insured, per‑item caps) | To verify the payable amount does not exceed limits. |\n| Confirmation of deductible applicability (policy‑specific deductible clause) | To validate the INR 1 000 compulsory deductible. |\n| Any endorsements or add‑ons that might affect depreciation or labour charges | To ensure no additional coverage modifies the calculation. |\n\n**Evidence References**  \n\n1. Claim Memory – NCB, Zero‑Depreciation status, Policy type, Vehicle age & engine capacity.  \n2. Deterministic Calculation – monetary totals, depreciation amounts, deductible, final payable.  \n3. Synthetic IMT Rules (*synthetic_imt_rules.txt*) – depreciation percentages for plastic, glass, metal; labour depreciation note.  \n4. Synthetic Deductible Schedule (*synthetic_deductibles.txt*) – compulsory deductible for ≤ 1500 cc.  \n\n---  \n\n*The adjudication system therefore flags this claim for human review.*",
+  "decision": "REFER_TO_HUMAN",
+  "missing_information": []
+}

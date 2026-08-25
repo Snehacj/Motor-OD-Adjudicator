@@ -1,0 +1,31 @@
+SYNTHETIC MOTOR INSURANCE ADD-ON REFERENCE
+FOR DEVELOPMENT AND TESTING ONLY
+
+IMPORTANT:
+This is a synthetic development document. Production decisions
+must use the actual applicable policy and endorsement wording.
+
+ZERO DEPRECIATION / NIL DEPRECIATION:
+
+When verified as active under the applicable policy endorsement,
+eligible parts may be considered without the standard depreciation
+deduction, subject to the actual endorsement terms and exclusions.
+
+ENGINE PROTECT:
+
+Engine-related damage should be assessed according to the actual
+Engine Protect endorsement wording. Do not assume that engine
+damage is covered merely because an accident occurred.
+
+CONSUMABLES COVER:
+
+Consumable items may be payable when the applicable consumables
+endorsement is active and the claimed items fall within its terms.
+
+RETURN TO INVOICE:
+
+RTI benefits must be assessed according to the actual policy
+endorsement wording and applicable conditions.
+
+SOURCE:
+Synthetic Development Add-on Reference

@@ -1,0 +1,51 @@
+SYNTHETIC MOTOR OD TARIFF REFERENCE
+FOR DEVELOPMENT AND TESTING ONLY
+
+IMPORTANT:
+This is a synthetic development document and is not an official
+Indian Motor Tariff document. Production decisions must use
+authorized and current policy/tariff sources.
+
+SECTION: DEPRECIATION
+
+Metal Parts:
+For development testing, the following age-based depreciation
+schedule is used:
+
+Vehicle age up to 6 months:
+0% depreciation
+
+Vehicle age above 6 months and up to 1 year:
+5% depreciation
+
+Vehicle age above 1 year and up to 2 years:
+15% depreciation
+
+Vehicle age above 2 years and up to 3 years:
+25% depreciation
+
+Vehicle age above 3 years and up to 4 years:
+25% depreciation
+
+Vehicle age above 4 years and up to 5 years:
+35% depreciation
+
+Vehicle age above 5 years and up to 10 years:
+40% depreciation
+
+Vehicle age above 10 years:
+50% depreciation
+
+Plastic / Nylon / Rubber Parts:
+50% depreciation for development testing.
+
+Glass Parts:
+0% depreciation for development testing.
+
+LABOUR:
+Labour charges do not receive material depreciation.
+Applicable garage labour/rate schedules must be retrieved
+from the relevant authorized source.
+
+SOURCE:
+Synthetic Development IMT Reference - Section: Depreciation
