@@ -36,3 +36,4 @@ streamlit
 requests
 numpy
 pandas
+langchain-huggingface
