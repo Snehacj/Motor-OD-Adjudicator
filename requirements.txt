@@ -37,3 +37,4 @@ requests
 numpy
 pandas
 langchain-huggingface
+sentence-transformers
